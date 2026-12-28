@@ -45,3 +45,46 @@
     -pour plus de précision : probablement après la réunion du 23
 
 
+
+## CR2 : 23 décembre 2026
+
+### Fait au préalable :
+
+- Création du projet sur Git
+
+- début du nettoyage des données : suppression des lignes inutiles (étude hors-France), 
+    
+- premières sources dans la bibliographie
+
+### discuté en réunion : 
+- propositions de différentes problématiques : 
+    
+- accord sur l’ensemble des fichiers à partager : mise en commun des sources (pré-biblio), fichier du premier rendu, carnet de bord, calendrier
+
+
+### Prochaine réunion : Lundi 28 décembre 
+
+#### -> objectifs 
+
+    - commencer l'écriture de la note exploratoire
+
+    - avoir terminé (ou presque) l'organisation des fichiers sur GitHub
+
+#### -> à préparer pour cette date : 
+    -ajouter les dits fichiers sur github (Joé)
+
+    -finaliser la mise au propre de la base de données (sélection des variables d’intérêt) (Maxime)
+
+    -commencer leur analyse monovariée et les interprétations
+
+    -lire les articles de biblio en profondeur et en chercher d’autres pour améliorer la sélection (Léna)
+
+    -se signaler auprès du tuteur. (Joé)
+
+
+
+
+
+
+
+
