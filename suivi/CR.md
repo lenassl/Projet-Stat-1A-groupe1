@@ -82,9 +82,38 @@
     -se signaler auprès du tuteur. (Joé)
 
 
+## CR3 : Lundi 28 décembre 
 
+### Fait au préalable : 
 
+    - lecture d'articles de la biblio et proposition de nouveaux 
 
+    - pré-sélection de variables d'intérêt : 10 pour la performance scolaire, 22 pour le bien-être
+
+    - ajouts des fichiers de suivi et d'un squelette pour la note exploratoire 
+
+### Discuté en réunion : 
+
+    - quelles variables garder pour l'analyse univariée qui conviendra dans la note exploratoire ? 
+    ST290, 291 (performance et confiance en maths)
+    ST327
+    tout ce qui est en gras + à quel point es-tu heureux 
+
+    - quel décorticage des termes du sujet pour mener la piste de réflexion ? 
+    le bien-être : différents types, etc. 
+    associé : qu'est-ce qui implique quoi ? 
+
+### Prochaine réunion : Vendredi 1 décembre 
+
+#### -> objectifs 
+
+    -ne pas être trop dans la merde pour le rendu 
+
+#### -> à préparer pour cette date 
+
+    - partie biblio bien avancée et définitions des termes 
+    - analyse univariée des variables 
+    - écrire beaucoup au tuteur :D 
 
 
 

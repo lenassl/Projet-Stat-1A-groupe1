@@ -31,3 +31,6 @@ stats sur cette variable (pourquoi cette variable et son sens) ;
 variables d’intéret ;
 
 - Début de prise en main de la BDD.
+
+
+## brouillon youpi ! 
