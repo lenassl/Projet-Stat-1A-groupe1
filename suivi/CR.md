@@ -103,7 +103,7 @@
     le bien-être : différents types, etc. 
     associé : qu'est-ce qui implique quoi ? 
 
-### Prochaine réunion : Vendredi 1 décembre 
+### Prochaine réunion : Vendredi 1er janvier
 
 #### -> objectifs 
 
