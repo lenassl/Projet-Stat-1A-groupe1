@@ -34,3 +34,14 @@ variables d’intéret ;
 
 
 ## brouillon youpi ! 
+
+## analyse des données 
+
+### Well-being (wb)
+
+Il faut sélectionner les variables qui concernent le bien-être **scolaire**. 
+Rien que des variables sur le "WB", il y en a 38. 
+
+Pour le scolaire pur et dur, on a : 
+
+    - to be continued 
