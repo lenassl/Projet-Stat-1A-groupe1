@@ -1,6 +1,11 @@
 #  un script qui permet d'afficher les questions associées aux colonnes d'un dataframe 
 
-# fonctions pour créer un vecteur qui contient toutes les questions 
+# fonctions pour créer un vecteur qui contient toutes les questions : 
+# comment l'utiliser ? 
+# 1) Exécuter la fonction label pour qu'elle apparaisse dans l'environnement
+# 2) Idem avec la fonction vec_question
+# 3) et voilà, mtn on peut faire dans la console par exemple la commande : 
+#     "print(vec_question(<mondataframe>))" et le résultat s'affihce : youpi ! 
 #en morceaux : 
 label <- function(df, x){
   result <- attr(df[[x]], which = "label")
@@ -19,7 +24,6 @@ vec_question <- function(df){
   return(questions)
 }
 
-q_df <- vec_question(pisa_wb)
 
 #juste imprimer le label 
 print_label <- function(df, x){
