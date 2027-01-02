@@ -33,9 +33,20 @@ variables d’intéret ;
 - Début de prise en main de la BDD.
 
 
-## brouillon youpi ! 
+## brouillon youpi !
 
-## analyse des données 
+## synthèse bibliographique
+
+### définition du bien-être
+On peut définir le bien-être principalement selon deux dimensions :
+- la dimension cognitive, qui correspond à la satisfaction de la vie. C'est l'individu qui l'évalue après réflexion
+- la dimension émotionnelle, le bien-être est alors un état dans lequel les aspects positifs l'emportent sur les aspects négatifs
+
+D'autres définitions incluent également la dimension sociale.
+
+Ces trois dimensions peuvent être évaluées en général, mais aussi en particulier à l'école. On retrouve alors l'avis de l'élève sur ce qu'elle lui apporte (dimension cognitive), ce qu'il ressent à son égard (dimension émotionnelle) ainsi que ses relations avec ses camarades et professeurs (dimension sociale).
+
+## analyse des données
 
 ### Well-being (wb)
 
